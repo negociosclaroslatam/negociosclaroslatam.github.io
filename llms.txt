@@ -11,6 +11,8 @@
 - [Viajes](https://negociosclaroslatam.github.io/viajes.html): Viajes de trabajo para pequeños negocios: conectividad sin roaming, ferias y compras en el exterior, con consejos prácticos.
 - [Nota del día](https://negociosclaroslatam.github.io/nota-del-dia.html): La nota del día para pequeños negocios en Colombia: una recomendación útil con enlaces de afiliado declarados.
 
+- [Ideas de negocio](https://negociosclaroslatam.github.io/ideas-de-negocio.html): Tres ideas de negocio por semana (pequeña, mediana, grande) del newsletter Ideas de Negocio al Día.
+
 ## Notas
 - [Renovar la matrícula mercantil: la cita que no puedes dejar pasar](https://negociosclaroslatam.github.io/matricula-mercantil-renovar.html): Si tu negocio está registrado en la cámara de comercio, la renovación anual tiene fecha límite. Así te organizas sin multas.
 - [Calendario tributario: cómo saber cuándo te toca declarar](https://negociosclaroslatam.github.io/calendario-tributario-como-leerlo.html): No memorices fechas: aprende a leer el calendario de la DIAN con tu NIT o cédula.
