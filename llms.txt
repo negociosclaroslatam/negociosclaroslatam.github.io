@@ -1,6 +1,6 @@
 # Negocios Claros
 
-> Noticias y guías en español para pequeños negocios en Colombia: impuestos (DIAN), seguros, energía, créditos y cámaras de comercio. Contenido elaborado con ayuda de IA y revisado con fuentes oficiales enlazadas en cada nota. Informativo, no es asesoría.
+> Noticias y guías en español para pequeños negocios en Colombia: impuestos (DIAN), seguros, energía, créditos, viajes de trabajo y cámaras de comercio. Contenido elaborado con ayuda de IA y revisado con fuentes oficiales enlazadas en cada nota. Informativo, no es asesoría.
 
 ## Secciones
 - [Impuestos](https://negociosclaroslatam.github.io/impuestos.html): Impuestos para pequeños negocios en Colombia: DIAN, calendario tributario y factura electrónica explicados fácil.
@@ -8,6 +8,7 @@
 - [Cámaras de comercio](https://negociosclaroslatam.github.io/camaras-de-comercio.html): Cámaras de comercio y registro mercantil: renovación de matrícula, RUES y trámites para tu negocio en Colombia.
 - [Energía](https://negociosclaroslatam.github.io/energia.html): Energía para pequeños negocios en Colombia: cómo leer la factura, reclamar y ahorrar.
 - [Créditos](https://negociosclaroslatam.github.io/creditos.html): Créditos para pequeños negocios en Colombia: qué revisar antes de firmar, tasa de usura y entidades vigiladas.
+- [Viajes](https://negociosclaroslatam.github.io/viajes.html): Viajes de trabajo para pequeños negocios: conectividad sin roaming, ferias y compras en el exterior, con consejos prácticos.
 - [Nota del día](https://negociosclaroslatam.github.io/nota-del-dia.html): La nota del día para pequeños negocios en Colombia: una recomendación útil con enlaces de afiliado declarados.
 
 ## Notas
@@ -19,3 +20,4 @@
 - [Nota del día: ¿datáfono, QR o link de pago? Cómo elegir sin pagar de más](https://negociosclaroslatam.github.io/nota-del-dia-cobrar-con-datafono-o-qr.html): Aceptar pagos electrónicos ayuda a vender más. Lo importante es comparar comisiones y tiempos de abono.
 - [Cómo leer la factura de energía de tu negocio y qué hacer si no cuadra](https://negociosclaroslatam.github.io/leer-factura-de-energia-del-negocio.html): La factura de energía es un gasto fijo que muchos pequeños negocios pagan sin revisar. Saber qué cobran y cómo reclamar puede ahorrarte dinero.
 - [Crédito para tu negocio: qué revisar antes de firmar](https://negociosclaroslatam.github.io/credito-para-tu-negocio-que-revisar.html): Hay muchas ofertas de crédito rápido para comerciantes. Antes de aceptar, compara el costo total y verifica que quien presta esté vigilado.
+- [Viaje de negocios: cómo evitar el roaming con una eSIM](https://negociosclaroslatam.github.io/nota-del-dia-viajar-por-negocios-sin-roaming-esim.html): Si viajas a una feria, a comprar mercancía o a ver un proveedor, el roaming de tu operador puede salir caro. Una eSIM de datos es una alternativa que conviene conocer antes de empacar.
