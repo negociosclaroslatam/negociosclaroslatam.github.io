@@ -1,0 +1,21 @@
+# Negocios Claros
+
+> Noticias y guías en español para pequeños negocios en Colombia: impuestos (DIAN), seguros, energía, créditos y cámaras de comercio. Contenido elaborado con ayuda de IA y revisado con fuentes oficiales enlazadas en cada nota. Informativo, no es asesoría.
+
+## Secciones
+- [Impuestos](https://negociosclaroslatam.github.io/impuestos.html): Impuestos para pequeños negocios en Colombia: DIAN, calendario tributario y factura electrónica explicados fácil.
+- [Seguros](https://negociosclaroslatam.github.io/seguros.html): Seguros para negocios en Colombia: qué cubren las pólizas de local, qué preguntar y cómo comparar.
+- [Cámaras de comercio](https://negociosclaroslatam.github.io/camaras-de-comercio.html): Cámaras de comercio y registro mercantil: renovación de matrícula, RUES y trámites para tu negocio en Colombia.
+- [Energía](https://negociosclaroslatam.github.io/energia.html): Energía para pequeños negocios en Colombia: cómo leer la factura, reclamar y ahorrar.
+- [Créditos](https://negociosclaroslatam.github.io/creditos.html): Créditos para pequeños negocios en Colombia: qué revisar antes de firmar, tasa de usura y entidades vigiladas.
+- [Nota del día](https://negociosclaroslatam.github.io/nota-del-dia.html): La nota del día para pequeños negocios en Colombia: una recomendación útil con enlaces de afiliado declarados.
+
+## Notas
+- [Renovar la matrícula mercantil: la cita que no puedes dejar pasar](https://negociosclaroslatam.github.io/matricula-mercantil-renovar.html): Si tu negocio está registrado en la cámara de comercio, la renovación anual tiene fecha límite. Así te organizas sin multas.
+- [Calendario tributario: cómo saber cuándo te toca declarar](https://negociosclaroslatam.github.io/calendario-tributario-como-leerlo.html): No memorices fechas: aprende a leer el calendario de la DIAN con tu NIT o cédula.
+- [Factura electrónica para pequeños negocios: lo básico que debes saber](https://negociosclaroslatam.github.io/factura-electronica-lo-basico.html): Quiénes deben facturar, qué opciones gratuitas hay y por qué conviene hacerlo bien desde el principio.
+- [Seguro para tu local: 5 preguntas antes de contratar](https://negociosclaroslatam.github.io/seguro-para-tu-local.html): Un incendio, un robo o una inundación pueden cerrar un negocio pequeño. Qué mirar antes de firmar una póliza.
+- [Nota del día: dos equipos básicos para atender mejor en el mostrador](https://negociosclaroslatam.github.io/nota-del-dia-2026-12-27-equipos-basicos-mostrador.html): Una impresora de recibos y una báscula comercial ayudan a dar cuenta clara de cada venta. Qué mirar antes de comprarlas.
+- [Nota del día: ¿datáfono, QR o link de pago? Cómo elegir sin pagar de más](https://negociosclaroslatam.github.io/nota-del-dia-cobrar-con-datafono-o-qr.html): Aceptar pagos electrónicos ayuda a vender más. Lo importante es comparar comisiones y tiempos de abono.
+- [Cómo leer la factura de energía de tu negocio y qué hacer si no cuadra](https://negociosclaroslatam.github.io/leer-factura-de-energia-del-negocio.html): La factura de energía es un gasto fijo que muchos pequeños negocios pagan sin revisar. Saber qué cobran y cómo reclamar puede ahorrarte dinero.
+- [Crédito para tu negocio: qué revisar antes de firmar](https://negociosclaroslatam.github.io/credito-para-tu-negocio-que-revisar.html): Hay muchas ofertas de crédito rápido para comerciantes. Antes de aceptar, compara el costo total y verifica que quien presta esté vigilado.
